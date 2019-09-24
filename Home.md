@@ -23,7 +23,11 @@
 * [TSP NEWS [과학기술] - 1인 과학기술 강의](https://www.youtube.com/channel/UCZfsEDznHWsGYXOACtxbM5A)
 * [데브멘토 - 신기술 & CTO 위주 강의](https://www.youtube.com/channel/UCwhiiipYzihCAL9cyHwa3aA)
 * [생활코딩 - 기초 웹교육](https://www.youtube.com/channel/UCvc8kv-i5fvFTJBFAk6n1SA)
-* 
+* [신성조  - 컴퓨터조립하는 남자](https://www.youtube.com/channel/UCNCZoEdHHuF76DZ78IBJvlQ)
+* [캘리탐험대 - 실리콘밸리 인터뷰 & 소개](https://www.youtube.com/channel/UCZX4ss_cfINJANJdNMgxjvg)
+* [SigGraph](https://www.youtube.com/channel/UCbaxUExGKrH2zxY4AkY9wCg)
+* [Android Developers](https://www.youtube.com/channel/UCVHFbqXqoYvEWM1Ddxl0QDg)
 
 재미
 * [FBE 헐리웃 리액션류](https://www.youtube.com/channel/UC0v-tlzsn0QZwJnkiaUSJVQ)
+* [오리지너 Origin_er : 어렵게 사회생활 시작하는 사람 스토리](https://www.youtube.com/channel/UCDqTWwFYdtJGney7E0-ppVg)
